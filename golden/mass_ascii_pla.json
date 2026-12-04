@@ -1,0 +1,9 @@
+{
+  "name": "mass_ascii_pla",
+  "args": [
+    "mass",
+    "golden/inputs/cube10_ascii.stl"
+  ],
+  "exit": 0,
+  "stdout": "12 triangles, volume 1.0 cm3, mass 1 g (PLA, solid)\n"
+}

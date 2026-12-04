@@ -1,0 +1,11 @@
+{
+  "name": "mass_density",
+  "args": [
+    "mass",
+    "golden/inputs/cube20_binary.stl",
+    "--density",
+    "2.5"
+  ],
+  "exit": 0,
+  "stdout": "12 triangles, volume 8.0 cm3, mass 20 g (density 2.5 g/cm3, solid)\n"
+}

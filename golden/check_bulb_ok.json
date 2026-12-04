@@ -1,0 +1,9 @@
+{
+  "name": "check_bulb_ok",
+  "args": [
+    "check",
+    "golden/inputs/bulb_ok.json"
+  ],
+  "exit": 0,
+  "stdout": "OK\nD 36.0 x L 100.0 mm, socket d 7.6 mm, min wall 10.6 mm\nmin outer radius 14.40 mm, socket half-diagonal 3.80 mm\nbounding box 36.0 x 36.0 x 100.0 mm\n"
+}

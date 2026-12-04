@@ -1,0 +1,11 @@
+{
+  "name": "mass_bad_density",
+  "args": [
+    "mass",
+    "golden/inputs/cube10_ascii.stl",
+    "--density",
+    "0"
+  ],
+  "exit": 2,
+  "stdout": ""
+}

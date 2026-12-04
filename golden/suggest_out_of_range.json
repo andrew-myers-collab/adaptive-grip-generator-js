@@ -1,0 +1,12 @@
+{
+  "name": "suggest_out_of_range",
+  "args": [
+    "suggest",
+    "--hand-length",
+    "100",
+    "--palm-width",
+    "80"
+  ],
+  "exit": 2,
+  "stdout": ""
+}

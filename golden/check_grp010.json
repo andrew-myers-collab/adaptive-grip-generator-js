@@ -1,0 +1,9 @@
+{
+  "name": "check_grp010",
+  "args": [
+    "check",
+    "golden/inputs/grp010_thin_wall.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP010: wall -0.82 mm is under 2.4 mm (reduce the shank or clearance, or increase grip_diameter)\n"
+}

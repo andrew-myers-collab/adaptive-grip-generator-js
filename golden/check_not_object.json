@@ -1,0 +1,9 @@
+{
+  "name": "check_not_object",
+  "args": [
+    "check",
+    "golden/inputs/not_object.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP001: the parameter set must be a JSON object\n"
+}

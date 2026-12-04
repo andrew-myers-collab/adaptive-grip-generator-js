@@ -1,0 +1,9 @@
+{
+  "name": "check_multi_error",
+  "args": [
+    "check",
+    "golden/inputs/multi_range.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP003: grip_diameter 19 is outside 20..50\nGRP003: grip_length 141 is outside 60..140\nGRP002: facets must be a whole number\nGRP004: grip_shape must be one of cylinder, bulb, contoured\nGRP001: unknown key color\nGRP002: shank_clearance must be a number\n"
+}

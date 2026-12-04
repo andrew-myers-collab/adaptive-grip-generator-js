@@ -1,0 +1,9 @@
+{
+  "name": "check_empty_object",
+  "args": [
+    "check",
+    "golden/inputs/empty_object.json"
+  ],
+  "exit": 0,
+  "stdout": "OK\nD 32.0 x L 100.0 mm, socket 12.6 x 3.6 mm, min wall 7.9 mm\nmin outer radius 14.50 mm, socket half-diagonal 6.55 mm\nbounding box 32.0 x 32.0 x 100.0 mm\n"
+}

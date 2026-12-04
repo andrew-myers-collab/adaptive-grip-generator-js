@@ -1,0 +1,12 @@
+{
+  "name": "suggest_large_hand",
+  "args": [
+    "suggest",
+    "--hand-length",
+    "230",
+    "--palm-width",
+    "110"
+  ],
+  "exit": 0,
+  "stdout": "Adaptive grip generator. Not a medical device. Try every grip with the user before regular use.\ngrip_diameter: 41 mm\ngrip_length: 130 mm\nThese are a starting point from a project heuristic, not a clinical rule.\n{\n  \"grip_shape\": \"contoured\",\n  \"grip_diameter\": 41,\n  \"grip_length\": 130,\n  \"finger_groove_count\": 4,\n  \"socket_depth\": 60,\n  \"groove_depth\": 1.5,\n  \"shank_shape\": \"flat\",\n  \"shank_width\": 12,\n  \"shank_thickness\": 3,\n  \"shank_clearance\": 0.3,\n  \"end_cap\": \"closed\",\n  \"facets\": 64\n}\n"
+}

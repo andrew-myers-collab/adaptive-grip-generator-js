@@ -1,0 +1,8 @@
+{
+  "name": "presets",
+  "args": [
+    "presets"
+  ],
+  "exit": 0,
+  "stdout": "Adaptive grip generator. Not a medical device. Try every grip with the user before regular use.\nWrote presets/grip_presets.json (5 synthetic presets, all valid)\n  SPOON-CONTOUR: D 32.0 x L 100.0 mm, socket 12.6 x 3.6 mm, min wall 7.9 mm\n  FORK-BULB: D 36.0 x L 110.0 mm, socket d 7.6 mm, min wall 10.6 mm\n  BRUSH-CYL: D 28.0 x L 100.0 mm, socket 14.6 x 4.6 mm, min wall 6.3 mm\n  PEN-BULB: D 26.0 x L 90.0 mm, socket d 9.6 mm, min wall 6.0 mm\n  TOOL-LARGE: D 45.0 x L 130.0 mm, socket 12.6 x 3.6 mm, min wall 14.4 mm\n"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "check_wrong_shape_keys",
+  "args": [
+    "check",
+    "golden/inputs/wrong_shape_keys.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP001: key groove_depth is only for grip_shape contoured\nGRP001: key shank_width is only for shank_shape flat\n"
+}

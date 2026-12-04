@@ -1,0 +1,9 @@
+{
+  "name": "mass_missing",
+  "args": [
+    "mass",
+    "golden/inputs/nope.stl"
+  ],
+  "exit": 2,
+  "stdout": ""
+}

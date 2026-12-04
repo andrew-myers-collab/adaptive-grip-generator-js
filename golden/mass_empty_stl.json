@@ -1,0 +1,9 @@
+{
+  "name": "mass_empty_stl",
+  "args": [
+    "mass",
+    "golden/inputs/empty.stl"
+  ],
+  "exit": 1,
+  "stdout": ""
+}

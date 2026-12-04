@@ -1,0 +1,9 @@
+{
+  "name": "check_grp012",
+  "args": [
+    "check",
+    "golden/inputs/grp012_open_short_socket.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP012: open end_cap runs the socket the full length; set socket_depth to grip_length (100)\n"
+}

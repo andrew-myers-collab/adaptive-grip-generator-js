@@ -1,0 +1,9 @@
+{
+  "name": "check_grp014",
+  "args": [
+    "check",
+    "golden/inputs/grp014_zero_grooves.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP014: finger_groove_count is 0; use grip_shape cylinder instead\n"
+}

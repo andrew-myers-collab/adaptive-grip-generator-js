@@ -1,0 +1,9 @@
+{
+  "name": "check_grp011",
+  "args": [
+    "check",
+    "golden/inputs/grp011_closed_deep_socket.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP011: closed end_cap needs socket_depth 98 <= grip_length - 3 = 97\n"
+}

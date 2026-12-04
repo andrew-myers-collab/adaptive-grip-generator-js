@@ -1,0 +1,9 @@
+{
+  "name": "check_missing_file",
+  "args": [
+    "check",
+    "golden/inputs/nope.json"
+  ],
+  "exit": 2,
+  "stdout": ""
+}

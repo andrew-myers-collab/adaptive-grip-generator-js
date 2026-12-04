@@ -1,0 +1,11 @@
+{
+  "name": "mass_binary_petg",
+  "args": [
+    "mass",
+    "golden/inputs/cube20_binary.stl",
+    "--material",
+    "PETG"
+  ],
+  "exit": 0,
+  "stdout": "12 triangles, volume 8.0 cm3, mass 10 g (PETG, solid)\n"
+}

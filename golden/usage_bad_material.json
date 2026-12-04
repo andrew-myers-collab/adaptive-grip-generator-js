@@ -1,0 +1,11 @@
+{
+  "name": "usage_bad_material",
+  "args": [
+    "mass",
+    "golden/inputs/cube10_ascii.stl",
+    "--material",
+    "ABS"
+  ],
+  "exit": 2,
+  "stdout": ""
+}

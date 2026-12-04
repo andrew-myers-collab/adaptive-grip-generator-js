@@ -1,0 +1,9 @@
+{
+  "name": "check_bad_json",
+  "args": [
+    "check",
+    "golden/inputs/bad_json.json"
+  ],
+  "exit": 2,
+  "stdout": ""
+}

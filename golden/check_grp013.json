@@ -1,0 +1,9 @@
+{
+  "name": "check_grp013",
+  "args": [
+    "check",
+    "golden/inputs/grp013_groove_pitch.json"
+  ],
+  "exit": 1,
+  "stdout": "GRP013: groove pitch 12.5 mm is under 14 mm (use a longer grip or fewer grooves)\n"
+}
