@@ -1,5 +1,7 @@
 # adaptive-grip-generator-js
 
+[![ci](https://github.com/andrew-myers-collab/adaptive-grip-generator-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/adaptive-grip-generator-js/actions/workflows/ci.yml)
+
 Not a medical device. The size suggestion is a starting point. A person must try the grip and check comfort, skin, and that the tool stays tight in the socket.
 
 ## Problem
